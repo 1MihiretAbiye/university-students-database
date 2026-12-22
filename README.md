@@ -77,6 +77,17 @@ university-students-database/
 5. Run `03_insert_sample_data.sql` to insert sample data.
 6. Run `04_queries_and_reports.sql` to test queries and generate reports.
 
+## 📸 Project Screenshots
+
+### Database Tables
+![Database Tables](screenshots/database_tables.png)
+
+### Student–Department JOIN
+![Student Department Join](screenshots/student_Department_Join.png)
+
+### Student–Department–Course Report
+![Student Department Course Report](screenshots/student_department_course_report.png)
+
 ## 📊 Example SQL Reports
 
 The project includes queries for:
