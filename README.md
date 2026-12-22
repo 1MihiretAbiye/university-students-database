@@ -71,10 +71,11 @@ university-students-database/
 ## ▶️ How to Run the Project
 
 1. Install MySQL and MySQL Workbench.
-2. Open `University_Students_Database_Portfolio.sql` in MySQL Workbench.
-3. Execute the script.
-4. The script creates the `university_db` database and its tables.
-5. Sample data and SQL queries are included for testing and reporting.
+2. Open the `sql` folder.
+3. Run `01_create_database.sql` to create the database.
+4. Run `02_create_tables.sql` to create the tables and relationships.
+5. Run `03_insert_sample_data.sql` to insert sample data.
+6. Run `04_queries_and_reports.sql` to test queries and generate reports.
 
 ## 📊 Example SQL Reports
 
