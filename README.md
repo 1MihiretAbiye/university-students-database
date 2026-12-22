@@ -22,14 +22,13 @@ The database organizes academic information into related tables and demonstrates
 
 ## 🗂️ Database Structure
 
-The database contains five main entities:
-
-Table                       Purpose                        
-`Department`                Stores university department information 
-`Student`                   Stores student information 
-`Instructor`                Stores instructor information 
-`Course`                    Stores course information 
-`Enrollment`                Connects students with the courses they take 
+| Table | Purpose |
+|---|---|
+| `Department` | Stores university department information |
+| `Student` | Stores student information |
+| `Instructor` | Stores instructor information |
+| `Course` | Stores course information |
+| `Enrollment` | Connects students with the courses they take |
 
 ## 🔗 Database Relationships
 
@@ -60,11 +59,14 @@ university-students-database/
 │
 ├── README.md
 │
-├── University_Students_Database_Portfolio.sql
+├── sql/
+│   ├── 01_create_database.sql
+│   ├── 02_create_tables.sql
+│   ├── 03_insert_sample_data.sql
+│   └── 04_queries_and_reports.sql
 │
 └── diagrams/
     └── University Database ERD Infographic.png
-```
 
 ## ▶️ How to Run the Project
 
